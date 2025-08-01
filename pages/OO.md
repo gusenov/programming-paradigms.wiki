@@ -93,6 +93,7 @@
 # Versus
 
 - YouTube / ThePrimeTime / [Functional Programming IS NO BETTER than Object Oriented Programming](https://www.youtube.com/watch?v=FjfgIImzhxc)
+- YouTube / [OOP vs. Data Oriented Programming: Which One to Choose?](https://www.youtube.com/watch?v=Wdid7okyytA) by *Venkat Subramaniam*
 
 # misc.
 
