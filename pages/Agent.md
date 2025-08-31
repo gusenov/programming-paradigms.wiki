@@ -40,6 +40,7 @@
 - Google Developers Blog / [Agent Development Kit: Making it easy to build multi-agent applications](https://developers.googleblog.com/en/agent-development-kit-easy-to-build-multi-agent-applications/)  *APR 09, 2025*
 - Хабр / [Google запускает открытый протокол Agent2Agent: теперь ИИ-агенты смогут свободно общаться друг с другом](https://habr.com/ru/news/899294/)  *2025-04-09*
 - The Information / [The Seven Kinds of AI Agents](https://www.theinformation.com/articles/seven-kinds-ai-agents)  *Jul 7, 2025*
+- VentureBeat / [How procedural memory can cut the cost and complexity of AI agents](https://venturebeat.com/ai/how-procedural-memory-can-cut-the-cost-and-complexity-of-ai-agents/)  *August 26, 2025*
 
 ## AI agents
 
