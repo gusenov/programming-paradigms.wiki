@@ -7,6 +7,7 @@
    - [Tagless-Final Style](https://okmij.org/ftp/tagless-final/index.html)  *is a method of embedding domain-specific languages (DSLs) in a typed functional host language such as Haskell, OCaml, Scala or Coq.*
 - [Domain Modeling](https://www.cs.sjsu.edu/faculty/pearce/modules/lectures/ooa/domain/DomainModeling.htm) by *[Jon Pearce](https://www.cs.sjsu.edu/~pearce/pearce.html)*
 - Хабр
+   - [Создаем свой диалект змеиного, или DSL на Python](https://habr.com/ru/companies/magnit/articles/807621/)
    - [Как я писала DSL](https://habr.com/ru/articles/905766/)
    - [DSL для интерактивных рассказов: как я написал язык, чтобы придумывать истории, а не кодить](https://habr.com/ru/articles/907798/)
 
