@@ -41,6 +41,7 @@
 - Хабр / [Google запускает открытый протокол Agent2Agent: теперь ИИ-агенты смогут свободно общаться друг с другом](https://habr.com/ru/news/899294/)  *2025-04-09*
 - The Information / [The Seven Kinds of AI Agents](https://www.theinformation.com/articles/seven-kinds-ai-agents)  *Jul 7, 2025*
 - VentureBeat / [How procedural memory can cut the cost and complexity of AI agents](https://venturebeat.com/ai/how-procedural-memory-can-cut-the-cost-and-complexity-of-ai-agents/)  *August 26, 2025*
+- Anthropic / [Writing effective tools for AI agents—using AI agents](https://www.anthropic.com/engineering/writing-tools-for-agents)
 
 ## AI agents
 
@@ -82,6 +83,7 @@
 
 - dev.by / [ИИ-агенты слишком часто ошибаются — компании теряют деньги и клиентов](https://devby.io/news/ii-agenty-slishkom-chasto-oshibautsya-kompanii-teryaut-dengi-i-klientov)
    - *главную проблема: чем сложнее задача и чем больше шагов требуется для ее выполнения, тем выше вероятность ошибок*
+- [Agents don’t fail because they lack tools — they fail because tools are messy. The current MCP hype often produces giant schemas with tens of thousands of tokens, poor data models, repeating APIs, and no clear way for an LLM to actually discover data. That only pollutes context with huge responses instead of narrowing to what’s needed.](https://www.linkedin.com/posts/dmitryalekhin_writing-effective-tools-for-ai-agentsusing-activity-7372280920730509312-3tUX/)
 
 # Evaluation, metrics, benchmarks
 

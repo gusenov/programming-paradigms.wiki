@@ -7,6 +7,8 @@
 - Хабр
    - [Слово Божие — функциональное программирование как основа Вселенной](https://habr.com/ru/articles/767864/) *(Сергей Шпадырев)*
 - Хабр / [От Аристотеля до Тьюринга: что такое функциональное программирование и как оно облегчает жизнь](https://habr.com/ru/companies/avito/articles/926544/)
+- [The Ruliology of Lambdas](https://writings.stephenwolfram.com/2025/09/the-ruliology-of-lambdas/) by *Stephen Wolfram*
+   - [LinkedIn](https://www.linkedin.com/posts/stephenwolfram_if-you-do-functional-programming-like-in-activity-7373436655963357184-Hv0q/)
 
 # Monads
 
