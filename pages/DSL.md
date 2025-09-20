@@ -10,6 +10,7 @@
    - [Создаем свой диалект змеиного, или DSL на Python](https://habr.com/ru/companies/magnit/articles/807621/)
    - [Как я писала DSL](https://habr.com/ru/articles/905766/)
    - [DSL для интерактивных рассказов: как я написал язык, чтобы придумывать истории, а не кодить](https://habr.com/ru/articles/907798/)
+- hexlet.io / [Курс JS: Предметно-ориентированное проектирование](https://ru.hexlet.io/courses/js-ddd)
 
 # Wikipedia
 
