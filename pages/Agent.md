@@ -42,6 +42,7 @@
 - The Information / [The Seven Kinds of AI Agents](https://www.theinformation.com/articles/seven-kinds-ai-agents)  *Jul 7, 2025*
 - VentureBeat / [How procedural memory can cut the cost and complexity of AI agents](https://venturebeat.com/ai/how-procedural-memory-can-cut-the-cost-and-complexity-of-ai-agents/)  *August 26, 2025*
 - Anthropic / [Writing effective tools for AI agents—using AI agents](https://www.anthropic.com/engineering/writing-tools-for-agents)
+- LinkedIn / JetBrains / [AI Agents, Explained](https://www.linkedin.com/posts/jetbrains_ai-agents-explained-activity-7376555455743090688-KlZy/)
 
 ## AI agents
 
