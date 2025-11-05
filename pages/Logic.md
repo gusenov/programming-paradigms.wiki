@@ -1,9 +1,13 @@
+# misc.
+
 - Хабр / [Релиз открытого инструментария для изучения логики LogiCola 3.0](https://habr.com/ru/news/813507/)
 - [24 most common logical fallacies](https://www.pesec.no/24-most-common-logical-fallacies/) by *Bruno Pešec*
    - Хабр / [Самые распространенные логические ошибки](https://habr.com/ru/companies/otus/articles/747938/)
 - BBC Bitesize / What is logical reasoning?
    - [KS2](https://www.bbc.co.uk/bitesize/articles/zxgdwmn)
    - [KS3](https://www.bbc.co.uk/bitesize/guides/z8jfyrd/revision/1)
+- [Перед лицом Сингулярности](https://intelligenceexplosion.com/ru/)
+   - [Почему Спок нерационален](https://intelligenceexplosion.com/ru/2011/why-spock-is-not-rational/)
 
 # Books
 
