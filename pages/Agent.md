@@ -67,6 +67,7 @@
 # GitHub
 
 - [crewAIInc/crewAI](https://github.com/crewAIInc/crewAI)  *Framework for orchestrating role-playing, autonomous AI agents. By fostering collaborative intelligence, CrewAI empowers agents to work together seamlessly, tackling complex tasks.*
+- [google/adk-go](https://github.com/google/adk-go)  *An open-source, code-first Go toolkit for building, evaluating, and deploying sophisticated AI agents with flexibility and control.*
 
 # misc.
 
