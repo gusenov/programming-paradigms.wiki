@@ -1,3 +1,5 @@
+# misc.
+
 - [ThinkAutomation / What is a rule-based system? What is it not?](https://www.thinkautomation.com/eli5/what-is-a-rule-based-system-what-is-it-not/)
    - A rule-based system is a
       - system that applies human-made rules to store, sort and manipulate data. In doing so, it mimics human intelligence.
@@ -10,6 +12,8 @@
       - Then comes any subsequent automated follow-up actions.
    - Examples
       - A trigger might be an email containing the word “invoice”. An action might then be to forward the email to the finance team.
+- Towards Data Science / [Building a Rules Engine from First Principles](https://towardsdatascience.com/building-a-rules-engine-from-first-principles/)
+   - [Dmitry Lesnik](https://www.linkedin.com/posts/dmitrylesnik_building-a-rules-engine-from-first-principles-activity-7391476119503261696-c1gv/)
 
 # Wikipedia
 
