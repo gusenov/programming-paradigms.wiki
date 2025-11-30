@@ -13,6 +13,8 @@
 - projects.eclipse.org
    - [Model Development Tools (MDT)](https://projects.eclipse.org/projects/modeling.mdt)
       - [Eclipse OCL (Object Constraint Language)](https://projects.eclipse.org/projects/modeling.mdt.ocl)
+- [Many Hard Leetcode Problems are Easy Constraint Problems](https://buttondown.com/hillelwayne/archive/many-hard-leetcode-problems-are-easy-constraint/)
+   - [Многие сложные задачи на LeetCode — это простые задачи на ограничения](https://habr.com/ru/companies/otus/articles/970468/)
 
 # Books
 
