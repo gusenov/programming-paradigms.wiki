@@ -1,3 +1,8 @@
+# Curriculum, roadmaps
+
+- roadmap.sh
+   - [ai-agents](https://roadmap.sh/ai-agents)
+
 # Wikipedia
 
 - [Multi-agent system](https://en.wikipedia.org/wiki/Multi-agent_system)
