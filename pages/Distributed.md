@@ -7,7 +7,12 @@
 - [Dapr.io](https://dapr.io/)  *Distributed Application Runtime*
    - [dapr/dapr](https://github.com/dapr/dapr)  *Dapr is a portable runtime for building distributed applications across cloud and edge, combining event-driven architecture with workflow orchestration.*
    - [dapr/quickstarts](https://github.com/dapr/quickstarts)  *Dapr quickstart code samples and tutorials showcasing core Dapr capabilities*
-
+- [On Idempotency Keys](https://www.morling.dev/blog/on-idempotency-keys/)
+- [Mastering Distributed Transactions: From 2PC to the Saga Pattern](https://medium.com/@aseem2372005/mastering-distributed-transactions-from-2pc-to-the-saga-pattern-690483d565c8)
+- GeeksforGeeks/ [Difference Between SAGA Pattern and 2-Phase Commit in Microservices](https://www.geeksforgeeks.org/system-design/difference-between-saga-pattern-and-2-phase-commit-in-microservices/)
+- Baeldung / [Difference Between Two-Phase Commit and Saga Pattern](https://www.baeldung.com/cs/two-phase-commit-vs-saga-pattern)
+- Хабр / [Распределённые транзакции в микросервисах: от SAGA до Two‑Phase Commit](https://habr.com/ru/articles/906484/)
+- r/ExperiencedDevs / [Given there is the Saga Pattern, why would you use Two-phase commit protocol (2PC)?](https://www.reddit.com/r/ExperiencedDevs/comments/1qocein/given_there_is_the_saga_pattern_why_would_you_use/)
 
 # Wikipedia
 
@@ -20,6 +25,11 @@
 - [Vector addition system](https://en.wikipedia.org/wiki/Vector_addition_system)  *is one of several mathematical modeling languages for the description of distributed systems.*
 
 # Protocols
+
+## 2PC
+
+- Wikipedia
+   - [Two-phase commit protocol](https://en.wikipedia.org/wiki/Two-phase_commit_protocol)
 
 ## Chord
 
