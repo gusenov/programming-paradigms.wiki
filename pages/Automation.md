@@ -23,3 +23,5 @@
 - Хабр
    - [n8n – от шаблонов и nodes до автоматизации AI agent и Telegram бота](https://habr.com/ru/companies/amvera/articles/908332/)
    - [Как n8n помогает быстро тестировать гипотезы и не привлекать при этом разработчиков?](https://habr.com/ru/articles/929098/)
+- freeCodeCamp.org
+   - [How to Build a Self-Hosted WhatsApp Bot with n8n and WAHA](https://www.freecodecamp.org/news/how-to-build-a-self-hosted-whatsapp-bot-with-n8n-and-waha/)  *how to use n8n and WAHA to build bots that respond to messages, trigger workflows*
