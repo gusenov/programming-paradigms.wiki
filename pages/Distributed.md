@@ -13,6 +13,12 @@
 - Baeldung / [Difference Between Two-Phase Commit and Saga Pattern](https://www.baeldung.com/cs/two-phase-commit-vs-saga-pattern)
 - Хабр / [Распределённые транзакции в микросервисах: от SAGA до Two‑Phase Commit](https://habr.com/ru/articles/906484/)
 - r/ExperiencedDevs / [Given there is the Saga Pattern, why would you use Two-phase commit protocol (2PC)?](https://www.reddit.com/r/ExperiencedDevs/comments/1qocein/given_there_is_the_saga_pattern_why_would_you_use/)
+- [AWS Prescriptive Guidance](https://aws.amazon.com/prescriptive-guidance/)
+   - [Cloud design patterns, architectures, and implementations](https://docs.aws.amazon.com/prescriptive-guidance/latest/cloud-design-patterns/)
+      - [Transactional outbox pattern](https://docs.aws.amazon.com/prescriptive-guidance/latest/cloud-design-patterns/transactional-outbox.html)
+- Milan Jovanović
+   - [Implementing the Outbox Pattern](https://www.milanjovanovic.tech/blog/implementing-the-outbox-pattern)
+   - [@MilanJovanovicTech](https://www.youtube.com/@MilanJovanovicTech) / [Implementing the Transactional Outbox Pattern from Scratch](https://www.youtube.com/watch?v=RjO2AH8JmV8)
 
 # Wikipedia
 
@@ -42,3 +48,5 @@
    - [fa2020](https://www.composablesystems.org/15-440/fa2020/)
    - [fa2022](https://www.composablesystems.org/15-440/fa2022/)
 - DEV Community / [8 System Design Courses to learn Distributed System Architecture (2025)](https://dev.to/somadevtoo/8-system-design-couress-to-learn-distributed-system-architecture-2025-4j81)
+- [Rock the JVM](https://rockthejvm.com/)
+   - [The Akka/Apache Pekko Bundle](https://rockthejvm.com/courses/the-akka-apache-pekko-bundle-with-scala)

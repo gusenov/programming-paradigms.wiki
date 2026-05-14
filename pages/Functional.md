@@ -1,3 +1,5 @@
+# misc.
+
 - [nealford.com • Functional Thinking](https://nealford.com/functionalthinking.html)
    - [Functional thinking: Thinking functionally, Part 1](https://web.archive.org/web/20110507083848/http://www.ibm.com/developerworks/java/library/j-ft1/index.html)
       - [Хабр / Functional thinking: Thinking functionally, Часть 1](https://habr.com/ru/post/128063/)
@@ -9,6 +11,8 @@
 - Хабр / [От Аристотеля до Тьюринга: что такое функциональное программирование и как оно облегчает жизнь](https://habr.com/ru/companies/avito/articles/926544/)
 - [The Ruliology of Lambdas](https://writings.stephenwolfram.com/2025/09/the-ruliology-of-lambdas/) by *Stephen Wolfram*
    - [LinkedIn](https://www.linkedin.com/posts/stephenwolfram_if-you-do-functional-programming-like-in-activity-7373436655963357184-Hv0q/)
+- [typelevel](https://typelevel.org/) *industry-proven, state-of-the-art libraries for functional programming*
+   - [Projects](https://typelevel.org/projects/)
 
 # Monads
 
