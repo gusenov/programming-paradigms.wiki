@@ -8,6 +8,7 @@
 # misc.
 
 - XDA / [5 of the best self-hosted services to automate your life](https://www.xda-developers.com/self-hosted-services-to-automate-your-life/)
+- [r/Automate](https://www.reddit.com/r/Automate/)
 
 # Games
 
