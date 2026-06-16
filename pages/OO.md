@@ -1,4 +1,8 @@
+# misc.
+
 - r/math / [OOP and Algebra](https://www.reddit.com/r/math/comments/j7e5ml/oop_and_algebra/)
+- [Encapsulation and inheritance in object-oriented programming languages](https://dl.acm.org/doi/10.1145/960112.28702)
+   - Хабр / [Алан Снайдер «Инкапсуляция и наследование в объектно-ориентированных языках программирования»](https://habr.com/ru/articles/1047584/)
 
 # Courses
 
