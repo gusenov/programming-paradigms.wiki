@@ -13,6 +13,7 @@
    - [LinkedIn](https://www.linkedin.com/posts/stephenwolfram_if-you-do-functional-programming-like-in-activity-7373436655963357184-Hv0q/)
 - [typelevel](https://typelevel.org/) *industry-proven, state-of-the-art libraries for functional programming*
    - [Projects](https://typelevel.org/projects/)
+- [Fast and Loose Reasoning is Morally Correct](https://www.cs.ox.ac.uk/jeremy.gibbons/publications/fast+loose.pdf)
 
 # Monads
 
