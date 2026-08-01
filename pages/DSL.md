@@ -11,6 +11,8 @@
    - [Как я писала DSL](https://habr.com/ru/articles/905766/)
    - [DSL для интерактивных рассказов: как я написал язык, чтобы придумывать истории, а не кодить](https://habr.com/ru/articles/907798/)
 - hexlet.io / [Курс JS: Предметно-ориентированное проектирование](https://ru.hexlet.io/courses/js-ddd)
+- martinFowler.com / [DSLs Enable Reliable Use of LLMs](https://martinfowler.com/articles/llm-and-dsls.html)
+   - [LinkedIn](https://www.linkedin.com/posts/martin-fowler-com_llms-generate-code-incredibly-fast-but-to-share-7482789928263942144-KySN/)
 
 # Wikipedia
 
