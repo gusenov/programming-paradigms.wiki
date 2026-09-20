@@ -55,6 +55,7 @@
 - [Automated theorem proving](https://en.wikipedia.org/wiki/Automated_theorem_proving)  *is a subfield of automated reasoning and mathematical logic dealing with proving mathematical theorems by computer programs.*
 - [Список когнитивных искажений](https://ru.wikipedia.org/wiki/%D0%A1%D0%BF%D0%B8%D1%81%D0%BE%D0%BA_%D0%BA%D0%BE%D0%B3%D0%BD%D0%B8%D1%82%D0%B8%D0%B2%D0%BD%D1%8B%D1%85_%D0%B8%D1%81%D0%BA%D0%B0%D0%B6%D0%B5%D0%BD%D0%B8%D0%B9)
 - [Logical reasoning](https://en.wikipedia.org/wiki/Logical_reasoning)  *is a mental activity that aims to arrive at a conclusion in a rigorous way.*
+- [Обобщение понятий](https://ru.wikipedia.org/wiki/%D0%9E%D0%B1%D0%BE%D0%B1%D1%89%D0%B5%D0%BD%D0%B8%D0%B5_%D0%BF%D0%BE%D0%BD%D1%8F%D1%82%D0%B8%D0%B9)
 
 # Problems, open problems
 
