@@ -18,6 +18,7 @@
       - r/logic / [Laws of Form by George Spencer-Brown](https://www.reddit.com/r/logic/comments/1n48ctw/laws_of_form_by_george_spencerbrown/)
    - Проектирование, разработка и поддержка ПО / [Законы формы](https://inexsu.wordpress.com/2020/05/26/%D0%B7%D0%B0%D0%BA%D0%BE%D0%BD%D1%8B-%D1%84%D0%BE%D1%80%D0%BC%D1%8B/)
 - Open Textbook Library / [Logical Reasoning](https://open.umn.edu/opentextbooks/textbooks/745) by *Bradley H. Dowden*
+- [Semilattice Structures](https://www.heldermann.de/R&E/RAE30/rae30.htm) by *Ivan Chajda, Radomír Halaš, Jan Kühr*
 
 # Wikipedia
 

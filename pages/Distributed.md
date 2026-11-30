@@ -19,6 +19,7 @@
 - Milan Jovanović
    - [Implementing the Outbox Pattern](https://www.milanjovanovic.tech/blog/implementing-the-outbox-pattern)
    - [@MilanJovanovicTech](https://www.youtube.com/@MilanJovanovicTech) / [Implementing the Transactional Outbox Pattern from Scratch](https://www.youtube.com/watch?v=RjO2AH8JmV8)
+- [A CRDT Primer Part I: Defanging Order Theory](https://blog.jtfmumm.com/2015/11/17/crdt-primer-1-defanging-order-theory/)
 
 # Wikipedia
 

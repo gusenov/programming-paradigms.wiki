@@ -1,3 +1,8 @@
+# History, evolution
+
+- [History of John Backus's functional programming project](https://softwarepreservation.computerhistory.org/FP/)
+   - [Paul McJones](https://www.linkedin.com/posts/paulmcjones_john-backus-spent-much-of-his-career-trying-share-7533015459496046593-jlf-/)
+
 # misc.
 
 - [nealford.com • Functional Thinking](https://nealford.com/functionalthinking.html)
